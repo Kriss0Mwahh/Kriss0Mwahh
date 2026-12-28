@@ -1,16 +1,20 @@
 
 
 
+
+
+
+
 <p align="center">────────────────────────────────────────────────────────────────────────<br>
 
 
 
 
-https://github.com/user-attachments/assets/34a67630-41dd-41f6-9089-3a4e07ae78f4
+https://github.com/user-attachments/assets/a7bc97dd-4e56-4c25-87fb-77473c72241c
 
 
 
-![2025_01_25_075_Kleki (2)](https://github.com/user-attachments/assets/af52f07a-b710-4e2c-8b52-6b749f7de6ca)
+
 <p align="center">────────────────────────────────────────────────────────────────────────<br>
   
 <p align="center"><img src=https://64.media.tumblr.com/4b790b83f62d87e956f4e0266e098a74/a99701de4660a168-66/s75x75_c1/412d7a3127374a6f1c81ec14b88a7f76d5610707.gifv>
